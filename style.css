@@ -1,0 +1,92 @@
+ body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 40px;
+    }
+/* Завдання 2 */
+
+  #animationArea {
+      margin-bottom: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      height: 200px;
+    }
+
+    .box {
+      width: 50px;
+      height: 50px;
+      background: cornflowerblue;
+      position: relative;
+      transition: 0.3s;
+    }
+    .circle {
+      width: 50px;
+      height: 50px;
+      background: tomato;
+      border-radius: 50%;
+      position: relative;
+      transition: 0.3s;
+    }
+/* ========================================================= */
+/* Завдання 3 */
+
+#gameArea {
+      position: relative;
+      width: 400px;
+      height: 400px;
+      margin: 20px auto;
+      border: 2px solid #333;
+      background: #fff;
+      overflow: hidden;
+    }
+    .target {
+      width: 50px;
+      height: 50px;
+      background: tomato;
+      border-radius: 50%;
+      position: absolute;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    #score, #time {
+      font-size: 20px;
+      margin: 10px;
+    }
+    #startBtn {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+/* =========================================================== */
+
+/* Завдання 4*/
+
+ #timerArea {
+      margin-top: 50px;
+    }
+    #timerMessage {
+      margin-top: 15px;
+      font-size: 20px;
+      color: green;
+    }
+    #timeInput {
+      width: 100px;
+      padding: 5px;
+      font-size: 16px;
+    }
+    #timerBtn {
+      padding: 6px 12px;
+      font-size: 16px;
+      margin-left: 5px;
+      cursor: pointer;
+    }
